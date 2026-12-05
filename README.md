@@ -30,7 +30,7 @@ No dependencies beyond Python's standard library (plus `pyserial` for the pollin
 
 Observations from DIN-rail RS485 networks: hubs and repeaters, serial device servers, IO acquisition modules, environmental sensors, all TS35-mounted, native Modbus RTU over RS485 and Modbus TCP over Ethernet.
 
-Maintained by [Allxiya Communication](https://allxiya.com). Corrections and additions welcome via issues.
+Maintained by [Allxiya Communication](https://allxiya.com). The same material is online, with diagrams and a bus calculator: [RS485 wiring and termination](https://allxiya.com/rs485-wiring-termination-reference/), [bus length and node budgeting](https://allxiya.com/rs485-bus-length-node-budget/), [Modbus RTU function codes](https://allxiya.com/modbus-rtu-function-codes-reference/). Corrections and additions welcome via issues.
 
 ## License
 
