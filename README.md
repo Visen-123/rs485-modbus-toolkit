@@ -1,0 +1,37 @@
+# RS485 / Modbus RTU Toolkit
+
+Reference material for engineers wiring and commissioning RS485 networks and Modbus RTU devices.
+
+Written from field commissioning work: the numbers here are the ones that actually decide whether a segment works — unit-load budgets, termination resistance measured with a meter, and the voltage-drop arithmetic that catches a run everyone assumed was fine.
+
+No dependencies beyond Python's standard library (plus `pyserial` for the polling example). Every code sample runs as-is.
+
+## Contents
+
+- [RS485 wiring and termination](docs/rs485-wiring-and-termination.md) — A/B polarity, 120 Ω termination, shield grounding, twisted-pair selection
+- [Modbus RTU function codes](docs/modbus-rtu-function-codes.md) — function codes 01/02/03/04/05/06/0F/10, exception codes, CRC-16 reference
+- [Bus length and node budgeting](docs/bus-length-and-node-budget.md) — how baud rate, cable gauge and unit loads interact
+- Examples
+  - [modbus_rtu_poll.py](examples/modbus_rtu_poll.py) — minimal RTU master, no external dependencies
+  - [rtu_crc16.py](examples/rtu_crc16.py) — CRC-16/MODBUS reference implementation with test vectors
+
+## Frequently hit problems
+
+| Symptom | Usual cause |
+|---|---|
+| No communication at all | A/B reversed, or no common ground reference |
+| Works at 9600, fails at 115200 | Missing termination, or stub length too long |
+| Intermittent CRC errors | Shield grounded at both ends (ground loop) |
+| Only first 16 of 32 nodes respond | Exceeded unit-load budget, needs a repeater |
+| Reads a fixed meaningless value | Voltage signal fed into a current input |
+| One channel plausible but wrong | VFD output cable sharing the same duct |
+
+## Field notes
+
+Observations from DIN-rail RS485 networks: hubs and repeaters, serial device servers, IO acquisition modules, environmental sensors, all TS35-mounted, native Modbus RTU over RS485 and Modbus TCP over Ethernet.
+
+Maintained by [Allxiya Communication](https://allxiya.com). Corrections and additions welcome via issues.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
