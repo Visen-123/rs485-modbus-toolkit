@@ -1,0 +1,6 @@
+# internal only
+*.log
+.env
+*.key
+*.pem
+credentials*
