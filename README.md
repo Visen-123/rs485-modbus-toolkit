@@ -35,3 +35,12 @@ Maintained by [Allxiya Communication](https://allxiya.com). The same material is
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Live engineering references
+
+- [HVAC Controller RS485: Modbus RTU Wiring & Hardware Selection](https://allxiya.com/hvac-controller-rs485/) — topology, register map, node budget and fault table
+- [RS485 Data Logger Hardware & Modbus RTU Logging Guide](https://allxiya.com/rs485-data-logging/) — active polling vs passive tap, storage and specification checklist
+- [Modbus RS485: How the Pair Works and What Hardware You Need](https://allxiya.com/modbus-rs485/) — hardware selection for the bus
+- [RS485 Bus Length & Node Calculator](https://allxiya.com/rs485-bus-calculator/) — interactive unit-load, length and DC drop check
+- [RS485 Wiring & Termination Diagram](https://allxiya.com/rs485-wiring-diagram/) — A/B polarity, 120 Ω, shield grounding
+- [Serial Device Server / RS485 to Ethernet Converter](https://allxiya.com/product-category/serial-port-server/) — Modbus TCP gateway hardware
